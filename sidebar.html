@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CodeLab AI Assistant</title>
+    <link rel="stylesheet" href="sidebar.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <header class="header-card">
+        <h1>CodeLab AI Assistant</h1>
+        <div class="header-row">
+          <span id="settingsSummary" class="settings-summary">Loading settings...</span>
+          <button id="openSettingsBtn" class="btn btn-secondary">Settings</button>
+        </div>
+      </header>
+
+      <section class="controls-card">
+        <button id="rstBtn" class="btn btn-primary">RST</button>
+        <button id="automateBtn" class="btn btn-success">Automate</button>
+        <button id="stopBtn" class="btn btn-danger">Stop</button>
+        <button id="chatBtn" class="btn btn-secondary">Chat</button>
+      </section>
+
+      <main id="chatLog" class="chat-log" aria-live="polite"></main>
+
+      <section class="chat-composer-card">
+        <textarea
+          id="chatInput"
+          class="chat-input"
+          placeholder="Ask about the current exercise or workflow..."
+          rows="3"
+        ></textarea>
+        <div class="chat-actions">
+          <button id="snapQuestionBtn" class="btn btn-secondary">Snap Question</button>
+          <button id="snapSolveTypeBtn" class="btn btn-primary">Snap Solve+Type</button>
+          <button id="typeCodeBtn" class="btn btn-success">Type Code</button>
+          <button id="sendChatBtn" class="btn btn-primary">Send</button>
+        </div>
+      </section>
+    </div>
+
+    <script src="sidebar.js"></script>
+  </body>
+</html>
